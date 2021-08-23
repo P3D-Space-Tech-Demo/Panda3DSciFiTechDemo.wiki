@@ -5,7 +5,7 @@ _Python Files_
 **1. [common.py](https://github.com/P3D-Space-Tech-Demo/Panda3DSciFiTechDemo/wiki/common.py)**
 - Initialisation Routine
     - Imports
-    - Instantiation of ShowBase
+    - Instantiation of ShowBase()
     - Scene, Invert, and Metal Shaders
     - Scene Filtering with CommonFilters()
     - Other Initialisation Information
