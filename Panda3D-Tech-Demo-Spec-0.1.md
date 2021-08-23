@@ -109,15 +109,119 @@ _Python Files_
 - create_beam()
 - create_beam_connector()
 - IdleWorkers class
+    - pop() classmethod
+    - add() classmethod
+    - clear() classmethod
+
 - Worker class
+    - __init__()
+    - destroy()
+    - reset_energy_beams()
+    - shoot_energy_beams()
+    - move_to_elevator()
+    - continue_job()
+    - do_job()
+        - deactivation_task()
+        - generate_part()
+        - activate_generator()
+        - deactivate_generator()
+    - get_nearest_elevator()
+    - set_part
+
 - WorkerBot class
+    - __init__()
+    - move()
+        - job_func()
+
 - WorkerDrone class
+    - __init__()
+    - destroy()
+    - wobble()
+    - stop_wobble()
+    - move()
+        - job_func()
+    - exit_compartment()
+    - fly_up()
+
 - Job class
+    - __init__()
+    - __bool__()
+    - __len__()
+    - create_mirror()
+    - done()
+    - next_job_index()
+    - notify_part_done()
+    - get_next_part()
+
 - Part class
+    - __init__()
+    - destroy()
+    - solidify()
+    - reset_size()
+    - move_to_ship()
+
 - Elevator class
+    - __init__()
+    - raise_platform()
+    - lower_platform()
+    - open_iris()
+    - close_iris()
+    - await_bot()
+    - raise_bot()
+        - open_iris()
+        - raise_if_none_waiting()
+    - lower_bot()
+    - add_request()
+    - handle_next_request()
+    - handle_requests() classmethod
+
 - DroneCompartment class
+    - __init__()
+    - destroy()
+    - open_iris()
+    - close_iris()
+    - release_drone()
+        - request()
+    - add_request()
+    - handle_next_request()
+
 - Hangar class
+    - __init__()
+        - remove_door_open_intervals()
+        - remove_door_close_intervals()
+        - hide_corridor()
+        - close_entrance_doors()
+        - open_entrance_doors()
+    - create_support_structure()
+    - create_corridor()
+    - add_containers()
+    - destroy()
+    - pulsate_emitters()
+    - lower_panel()
+    - slide_panel()
+    - raise_elevator_platform()
+    - deactivate_forcefield()
+    - lower_elevator_platform()
+    - raise_panel()
+    - raise_stairs()
+
 - Section1 class
+    - __init__()
+        - enable_orbital_cam()
+        - cam_switch()
+    - start_jobs()
+    - parse_job_schedule()
+    - move_camera()
+    - setup_elevator_camera()
+    - add_primitive()
+    - add_mirror_job
+    - check_job()
+    - check_workers_done()
+    - pauseGame()
+    - resumeGame()
+    - destroy_holo_ship()
+    - destroy()
+
 - initialise()
 - KeyBindings
 
