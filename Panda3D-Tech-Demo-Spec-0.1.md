@@ -2,7 +2,7 @@
 
 _Python Files_
 
-**1. common.py**
+**1. [common.py](https://github.com/P3D-Space-Tech-Demo/Panda3DSciFiTechDemo/wiki/common.py)**
 - Initialization Routine
     - Imports
     - Instantiation of ShowBase
@@ -16,7 +16,7 @@ _Python Files_
     - ResumableTask class (PythonTask)
 
 
-**2. fp_ctrl.py**
+**2. [fp_ctrl.py](https://github.com/P3D-Space-Tech-Demo/Panda3DSciFiTechDemo/wiki/fp_ctrl.py)**
 - Initialization Routine
 - setKey()
 - reset_key_map()
