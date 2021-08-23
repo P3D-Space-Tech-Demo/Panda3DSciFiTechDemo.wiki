@@ -5,136 +5,136 @@ _Python Files_
 1. common.py
 - Initialization Routine
     - Imports
-    |__ Instantiation of ShowBase
-    |__ Scene, Invert, and Metal Shaders
-    |__ Scene Filtering with CommonFilters()
-    |__ Other Initialization Information
-    |__ getOption() and setOption()
-    |__ loadParticles(), start_particles(), and load_particle_config()
-    |__ create_skybox()
-    |__ Event class
-    |__ ResumableTask class (PythonTask)
+    - Instantiation of ShowBase
+    - Scene, Invert, and Metal Shaders
+    - Scene Filtering with CommonFilters()
+    - Other Initialization Information
+    - getOption() and setOption()
+    - loadParticles(), start_particles(), and load_particle_config()
+    - create_skybox()
+    - Event class
+    - ResumableTask class (PythonTask)
 
 2. fp_ctrl.py
-  |__ Initialization Routine
-  |__ setKey()
-  |__ reset_key_map()
-  |__ fp_init()
-  |__ do_jump()
-  |__ fp_cleanup()
-  |__ enable_fp_camera()
-  |__ disable_fp_camera()
-  |__ pause_fp_camera()
-  |__ resume_fp_camera()
-  |__ update_cam()
-  |__ physics_update()
-  |__ make_collision()
-  |__ collider_data()
-  |__ KeyBindings
+- Initialization Routine
+- setKey()
+- reset_key_map()
+- fp_init()
+- do_jump()
+- fp_cleanup()
+- enable_fp_camera()
+- disable_fp_camera()
+- pause_fp_camera()
+- resume_fp_camera()
+- update_cam()
+- physics_update()
+- make_collision()
+- collider_data()
+- KeyBindings
 
 3. Game.py
-  |__ Initialization Routine
-  |__ buildOptionsMenu()
-  |__ Game class
-    |__ makeButton()
-    |__ __init__()
-    |__ readOptions()
-    |__ updateSlider()
-    |__ updateCheck()
-    |__ updateMenu()
-    |__ parseOptionVal()
-    |__ getOptionValueString()
-    |__ writeOptions()
-    |__ setOptionData()
-    |__ setOptionWidgets()
-    |__ setOptionValue()
-    |__ setOptionValueFromSlider()
-    |__ setOptionValueFromMenu()
-    |__ addOptionSlider()
-    |__ addOptionCheck()
-    |__ addOptionRadioSet()
-    |__ addOptionMenu()
-    |__ addOptionHeading()
-    |__ updateOptionsCanvasSize()
-    |__ setMusicVolume()
-    |__ setSoundVolume()
-    |__ setResolution()
-    |__ updateTitleForWindowSize()
-    |__ toggleFrameRateMeter()
-    |__ windowUpdated()
-    |__ openMenu()
-    |__ openOptions()
-    |__ openPauseMenu()
-    |__ returnToGame()
-    |__ startGame()
-    |__ startSection()
-    |__ sectionSpecificMenuDone()
-    |__ startSectionInternal()
-    |__ selectSection()
-    |__ restartCurrentSection()
-    |__ gameOver()
-    |__ closeOptionsMenu()
-    |__ closeCurrentMenu()
-    |__ cleanupCurrentSection()
-    |__ destroy()
-    |__ quit()
+- Initialization Routine
+- buildOptionsMenu()
+- Game class
+    - makeButton()
+    - __init__()
+    - readOptions()
+    - updateSlider()
+    - updateCheck()
+    - updateMenu()
+    - parseOptionVal()
+    - getOptionValueString()
+    - writeOptions()
+    - setOptionData()
+    - setOptionWidgets()
+    - setOptionValue()
+    - setOptionValueFromSlider()
+    - setOptionValueFromMenu()
+    - addOptionSlider()
+    - addOptionCheck()
+    - addOptionRadioSet()
+    - addOptionMenu()
+    - addOptionHeading()
+    - updateOptionsCanvasSize()
+    - setMusicVolume()
+    - setSoundVolume()
+    - setResolution()
+    - updateTitleForWindowSize()
+    - toggleFrameRateMeter()
+    - windowUpdated()
+    - openMenu()
+    - openOptions()
+    - openPauseMenu()
+    - returnToGame()
+    - startGame()
+    - startSection()
+    - sectionSpecificMenuDone()
+    - startSectionInternal()
+    - selectSection()
+    - restartCurrentSection()
+    - gameOver()
+    - closeOptionsMenu()
+    - closeCurrentMenu()
+    - cleanupCurrentSection()
+    - destroy()
+    - quit()
 
 4. holo.py
-  |__ apply_hologram()
-  |__ make_wire()
-  |__ holo_cleanup()
+- apply_hologram()
+- make_wire()
+- holo_cleanup()
 
 5. Ships.py
-  |__ Ships Data
+- Ships Data
 
 6. ShipSpec.py
-  |__ ShipSpec class
+- ShipSpec class
 
 7. section1.py
-  |__ Initialization
-  |__ add_section_task()
-  |__ remove_section_tasks()
-  |__ pause_section_tasks()
-  |__ resume_section_tasks()
-  |__ pause_section_intervals()
-  |__ resume_section_intervals()
-  |__ make_simple_spotlight()
-  |__ Custom Multi-Array Vertex Format
-  |__ create_beam()
-  |__ create_beam_connector()
-  |__ IdleWorkers class
-  |__ Worker class
-  |__ WorkerBot class
-  |__ WorkerDrone class
-  |__ Job class
-  |__ Part class
-  |__ Elevator class
-  |__ DroneCompartment class
-  |__ Hangar class
-  |__ Section1 class
-  |__ initialise()
-  |__ KeyBindings
+- Initialization
+- add_section_task()
+- remove_section_tasks()
+- pause_section_tasks()
+- resume_section_tasks()
+- pause_section_intervals()
+- resume_section_intervals()
+- make_simple_spotlight()
+- Custom Multi-Array Vertex Format
+- create_beam()
+- create_beam_connector()
+- IdleWorkers class
+- Worker class
+- WorkerBot class
+- WorkerDrone class
+- Job class
+- Part class
+- Elevator class
+- DroneCompartment class
+- Hangar class
+- Section1 class
+- initialise()
+- KeyBindings
 
 8. Section2 .py Library
-  |__ CommonValues.py
-  |__ EndPortal.py
-  |__ Enemy.py
-  |__ EnemyShips.py
-  |__ Explosion.py
-  |__ GameObject.py
-  |__ Level.py
-  |__ mission.py
-  |__ Player.py
-  |__ PlayerWeapons.py
-  |__ Section2.py
-  |__ Spawner.py
-  |__ SpecificEnemies.py
-  |__ Trigger.py
-  |__ UpdatingEffect.py
-  |__ Weapon.py
+- CommonValues.py
+- EndPortal.py
+- Enemy.py
+- EnemyShips.py
+- Explosion.py
+- GameObject.py
+- Level.py
+- mission.py
+- Player.py
+- PlayerWeapons.py
+- Section2.py
+- Spawner.py
+- SpecificEnemies.py
+- Trigger.py
+- UpdatingEffect.py
+- Weapon.py
 
 9. Section3.py
-  |__ Initialization
-  |__ /reference Folder
+- Initialization
+- /reference Folder
 
 10. Section4 TBD
