@@ -1,0 +1,1 @@
+The Panda3D Tech Demo is under active development, and this Wiki represents the work in progress documentation of the high-level program structure and core functionality.
