@@ -82,7 +82,7 @@ _Python Files_
     - quit()
 
 
-**4. holo.py**
+**4. [holo.py](https://github.com/P3D-Space-Tech-Demo/Panda3DSciFiTechDemo/wiki/holo.py)**
 - apply_hologram()
 - make_wire()
 - holo_cleanup()
