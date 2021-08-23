@@ -410,7 +410,7 @@ _Python Files_
         - update()
         - destroy()
 
-**9. Section3.py**
+**9. [Section3.py](https://github.com/P3D-Space-Tech-Demo/Panda3DSciFiTechDemo/wiki/Section3.py)**
 - Initialisation
 - /reference Folder
 
