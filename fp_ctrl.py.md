@@ -1,0 +1,1 @@
+fp_ctrl.py provides a top-level first person character controller with Bullet physics to game sections. The module also includes support for collision generation and collision detection.
