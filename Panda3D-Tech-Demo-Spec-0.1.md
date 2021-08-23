@@ -3,12 +3,12 @@
 _Python Files_
 
 **1. [common.py](https://github.com/P3D-Space-Tech-Demo/Panda3DSciFiTechDemo/wiki/common.py)**
-- Initialization Routine
+- Initialisation Routine
     - Imports
     - Instantiation of ShowBase
     - Scene, Invert, and Metal Shaders
     - Scene Filtering with CommonFilters()
-    - Other Initialization Information
+    - Other Initialisation Information
     - getOption() and setOption()
     - loadParticles(), start_particles(), and load_particle_config()
     - create_skybox()
@@ -35,7 +35,7 @@ _Python Files_
 
 
 **3. [Game.py](https://github.com/P3D-Space-Tech-Demo/Panda3DSciFiTechDemo/wiki/Game.py)**
-- Initialization Routine
+- Initialisation Routine
 - buildOptionsMenu()
 - Game class
     - makeButton()
@@ -97,7 +97,7 @@ _Python Files_
 
 
 **7. [section1.py](https://github.com/P3D-Space-Tech-Demo/Panda3DSciFiTechDemo/wiki/section1.py)**
-- Initialization
+- Initialisation
 - add_section_task()
 - remove_section_tasks()
 - pause_section_tasks()
@@ -236,7 +236,7 @@ _Python Files_
 
 
 **9. Section3.py**
-- Initialization
+- Initialisation
 - /reference Folder
 
 
