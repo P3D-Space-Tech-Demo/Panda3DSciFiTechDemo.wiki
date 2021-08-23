@@ -1,0 +1,1 @@
+Section3.py contains the core Section 3 game code which supports a first person shooter.
