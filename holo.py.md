@@ -1,0 +1,1 @@
+holo.py provides support for "holographic" Cg shader effects applied at the node-level. The module utilizes a noise texture which is rendered with translucent distortion on a loaded model.
