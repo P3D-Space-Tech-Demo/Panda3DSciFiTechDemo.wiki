@@ -348,13 +348,67 @@ _Python Files_
         - fire()
         - triggerPressed()
 - Section2.py
+    - Section2 class
+        - __init__()
+        - toggleThirdPerson()
+        - startGame()
+        - resumeGame()
+        - pauseGame()
+        - activated()
+        - updateKeyMap()
+        - update()
+        - projectileImpact()
+        - gameObjectPhysicalImpact()
+        - triggerActivated()
+        - exitTriggered()
+        - cleanupLevel()
+        - destroy()
+    - initialise()
+    - addOptions()
 - Spawner.py
+    - Spawner class
+        - __init__()
+        - destroy()
 - SpecificEnemies.py
 - Trigger.py
+    - Trigger class
+        - __init__()
+        - destroy()
 - UpdatingEffect.py
+    - UpdatingEffect class
+        - __init__()
+        - start()
+        - finish()
+        - update()
+        - destroy()
 - Weapon.py
-
-
+    - Weapon class
+        - __init__()
+        - setAvailable()
+        - activate()
+        - deactivate()
+        - triggerPressed()
+        - triggerReleased()
+        - update()
+        - fire()
+        - destroy()
+   - ProjectileWeapon class
+        - __init__()
+        - deactivate()
+        - update()
+        - fire()
+   - Projectile class
+        - __init__()
+        - makeRealProjectileFromTemplate() staticmethod
+        - generateCollisionObject()
+        - fly()
+        - update()
+        - impact()
+        - destroy()
+   - SeekingProjectile class
+        - __init__()
+        - update()
+        - destroy()
 **9. Section3.py**
 - Initialisation
 - /reference Folder
