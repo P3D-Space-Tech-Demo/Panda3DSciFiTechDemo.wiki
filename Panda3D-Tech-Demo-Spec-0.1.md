@@ -219,7 +219,28 @@ _Python Files_
 **8. Section2 .py Library**
 - CommonValues.py
 - EndPortal.py
+    - create_sphere()
+    - SphericalPortalSystem class
+        - __init__()
+        - update_portal_cam()
+        - destroy()
 - Enemy.py
+    - Enemy class
+        - __init__()
+        - setupExplosion()
+        - setFlinchPool()
+        - resetFlinchCounter()
+        - alterHealth()
+        - flinch()
+        - update()
+        - runLogic()
+        - attackPerformed()
+        - onDeath()
+        - destroy()
+    - FighterEnemy class
+        - __init__()
+        - runLogic()
+        - destroy()
 - EnemyShips.py
 - Explosion.py
 - GameObject.py
