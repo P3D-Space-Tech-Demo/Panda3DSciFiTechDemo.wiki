@@ -1,0 +1,1 @@
+section1.py contains the core Section 1 game code which supports the procedural generation of spacecraft models in a hangar environment.
