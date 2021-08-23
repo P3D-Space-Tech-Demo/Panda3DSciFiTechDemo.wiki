@@ -2,7 +2,7 @@
 
 _Python Files_
 
-1. common.py
+**1. common.py**
 - Initialization Routine
     - Imports
     - Instantiation of ShowBase
@@ -15,7 +15,8 @@ _Python Files_
     - Event class
     - ResumableTask class (PythonTask)
 
-2. fp_ctrl.py
+
+**2. fp_ctrl.py**
 - Initialization Routine
 - setKey()
 - reset_key_map()
@@ -32,7 +33,8 @@ _Python Files_
 - collider_data()
 - KeyBindings
 
-3. Game.py
+
+**3. Game.py**
 - Initialization Routine
 - buildOptionsMenu()
 - Game class
@@ -79,18 +81,22 @@ _Python Files_
     - destroy()
     - quit()
 
-4. holo.py
+
+**4. holo.py**
 - apply_hologram()
 - make_wire()
 - holo_cleanup()
 
-5. Ships.py
+
+**5. Ships.py**
 - Ships Data
 
-6. ShipSpec.py
+
+**6. ShipSpec.py**
 - ShipSpec class
 
-7. section1.py
+
+**7. section1.py**
 - Initialization
 - add_section_task()
 - remove_section_tasks()
@@ -115,7 +121,8 @@ _Python Files_
 - initialise()
 - KeyBindings
 
-8. Section2 .py Library
+
+**8. Section2 .py Library**
 - CommonValues.py
 - EndPortal.py
 - Enemy.py
@@ -133,8 +140,10 @@ _Python Files_
 - UpdatingEffect.py
 - Weapon.py
 
-9. Section3.py
+
+**9. Section3.py**
 - Initialization
 - /reference Folder
 
-10. Section4 TBD
+
+**10. Section4 TBD**
