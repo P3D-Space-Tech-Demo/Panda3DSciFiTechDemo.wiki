@@ -205,7 +205,7 @@ _Python Files_
     - move_camera()
     - setup_elevator_camera()
     - add_primitive()
-    - add_mirror_job
+    - add_mirror_job()
     - check_job()
     - check_workers_done()
     - pauseGame()
