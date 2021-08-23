@@ -216,7 +216,7 @@ _Python Files_
 - KeyBindings
 
 
-**8. Section2 .py Library**
+**8. [Section2 .py Library](https://github.com/P3D-Space-Tech-Demo/Panda3DSciFiTechDemo/wiki/Section2-.py-Library)**
 - CommonValues.py
 - EndPortal.py
     - create_sphere()
