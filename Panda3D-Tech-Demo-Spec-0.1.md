@@ -112,7 +112,6 @@ _Python Files_
     - pop() classmethod
     - add() classmethod
     - clear() classmethod
-
 - Worker class
     - __init__()
     - destroy()
@@ -127,12 +126,10 @@ _Python Files_
         - deactivate_generator()
     - get_nearest_elevator()
     - set_part
-
 - WorkerBot class
     - __init__()
     - move()
         - job_func()
-
 - WorkerDrone class
     - __init__()
     - destroy()
@@ -142,7 +139,6 @@ _Python Files_
         - job_func()
     - exit_compartment()
     - fly_up()
-
 - Job class
     - __init__()
     - __bool__()
@@ -152,14 +148,12 @@ _Python Files_
     - next_job_index()
     - notify_part_done()
     - get_next_part()
-
 - Part class
     - __init__()
     - destroy()
     - solidify()
     - reset_size()
     - move_to_ship()
-
 - Elevator class
     - __init__()
     - raise_platform()
@@ -174,7 +168,6 @@ _Python Files_
     - add_request()
     - handle_next_request()
     - handle_requests() classmethod
-
 - DroneCompartment class
     - __init__()
     - destroy()
@@ -184,7 +177,6 @@ _Python Files_
         - request()
     - add_request()
     - handle_next_request()
-
 - Hangar class
     - __init__()
         - remove_door_open_intervals()
@@ -204,7 +196,6 @@ _Python Files_
     - lower_elevator_platform()
     - raise_panel()
     - raise_stairs()
-
 - Section1 class
     - __init__()
         - enable_orbital_cam()
@@ -221,7 +212,6 @@ _Python Files_
     - resumeGame()
     - destroy_holo_ship()
     - destroy()
-
 - initialise()
 - KeyBindings
 
