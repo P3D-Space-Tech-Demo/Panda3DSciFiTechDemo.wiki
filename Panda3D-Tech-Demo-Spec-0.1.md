@@ -242,12 +242,111 @@ _Python Files_
         - runLogic()
         - destroy()
 - EnemyShips.py
+    - BasicEnemyBlaster class
+        - __init__()
+    - BasicEnemy class
+        - __init__()
+        - setupExplosion()
+        - update()
+        - runLogic()
+        - destroy()
 - Explosion.py
+    - Explosion class
+        - __init__()
+        - calcFullDuration()
+        - activate()
+        - update()
+        - isAlive()
+        - destroy()
 - GameObject.py
+    - GameObject class
+        - __init__()
+        - physicalImpact()
+        - update()
+        - alterHealth()
+        - turnTowards()
+        - updateTurn()
+        - getAngleWithVec()
+        - destroy()
+    - ArmedObject class
+        - __init__()
+        - weaponFired()
+        - weaponReset()
+        - weaponFired()
+        - addWeapon()
+        - startFiringSet()
+        - ceaseFiringSet()
+        - update()
+        - attackPerformed()
+        - destroy()
+    - ShieldedObject class
+        - __init__()
+        - alterHealth()
+        - update()
+        - destroy()
+    - Blast class
+        - __init__()
+        - update()
+        - destroy()
 - Level.py
+    - Level class
+        - __init__()
+        - interpretGeometry()
+        - setPlayerSpawnPoint()
+        - setExit()
+        - buildSpawners()
+        - activateSpawner()
+        - activateSpawnerInternal()
+        - activateSpawnerGroup()
+        - buildTriggers()
+        - triggerActivated()
+        - addBlast()
+        - update()
+        - destroy()
 - mission.py
+    - activateSpawner()
 - Player.py
+    - Player class
+        - __init__()
+        - applyUIShader()
+        - toggleThirdPerson()
+        - setThirdPerson()
+        - forceCameraPosition()
+        - updateDeathCutscene()
+        - updateCamera()
+        - update()
+        - weaponReset()
+        - attackPerformed()
+        - postTraversalUpdate()
+        - alterHealth()
+        - alterEnergy()
+        - alterMissileCount()
+        - updateHealthUI()
+        - updateEnergyUI()
+        - updateMissileUI()
+        - updateSpeedometer()
+        - updateRadar()
+        - addUpdatingEffect()
+        - destroy()
 - PlayerWeapons.py
+    - BlasterProjectile class
+        - __init__()
+        - impact()
+    - BlasterWeapon class
+        - __init__()
+        - fire()
+        - triggerPressed()
+        - triggerReleased()
+        - update()
+        - destroy()
+    - Rocket class
+        - __init__()
+        - update()
+        - impact()
+    - RocketWeapon class
+        - __init__()
+        - fire()
+        - triggerPressed()
 - Section2.py
 - Spawner.py
 - SpecificEnemies.py
