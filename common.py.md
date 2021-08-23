@@ -1,0 +1,1 @@
+common.py is the top-level section interface which instantiates direct.showbase.ShowBase, rendering configurations, particle effects, pause game functionality, key binding, game time and other top-level program features.
