@@ -3,8 +3,8 @@
 _Python Files_
 
 1. common.py
-  |__ Initialization Routine
-    |__ Imports
+- Initialization Routine
+-- Imports
     |__ Instantiation of ShowBase
     |__ Scene, Invert, and Metal Shaders
     |__ Scene Filtering with CommonFilters()
