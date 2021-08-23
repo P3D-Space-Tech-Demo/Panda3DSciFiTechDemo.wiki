@@ -17,7 +17,7 @@ _Python Files_
 
 
 **2. [fp_ctrl.py](https://github.com/P3D-Space-Tech-Demo/Panda3DSciFiTechDemo/wiki/fp_ctrl.py)**
-- Initialization Routine
+- Initialisation Routine
 - setKey()
 - reset_key_map()
 - fp_init()
