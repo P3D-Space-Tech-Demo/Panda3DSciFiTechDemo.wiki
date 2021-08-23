@@ -34,7 +34,7 @@ _Python Files_
 - KeyBindings
 
 
-**3. Game.py**
+**3. [Game.py](https://github.com/P3D-Space-Tech-Demo/Panda3DSciFiTechDemo/wiki/Game.py)**
 - Initialization Routine
 - buildOptionsMenu()
 - Game class
