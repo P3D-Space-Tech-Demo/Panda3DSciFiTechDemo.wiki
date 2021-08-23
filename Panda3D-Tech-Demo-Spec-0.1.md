@@ -96,7 +96,7 @@ _Python Files_
 - ShipSpec class
 
 
-**7. section1.py**
+**7. [section1.py](https://github.com/P3D-Space-Tech-Demo/Panda3DSciFiTechDemo/wiki/section1.py)**
 - Initialization
 - add_section_task()
 - remove_section_tasks()
