@@ -1,0 +1,1 @@
+Section2 is a directory which contains the core Section 2 code which supports a space combat simulation.
