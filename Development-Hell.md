@@ -44,7 +44,7 @@ The development of the Panda3D Tech Demo (2021) has not been without challenges 
     - Shader integration woes and reliefs
     - Design of the soft cam and movement effects
     - Design of the spherical portal system
-    - Using the built-in collision system with preloaded .gltf visible geometry collision generation for a portal tunnel
+    - Solving .gltf collision modeling the preloaded way, Part 2: Spherical Portal Tunnel Edition
 
 - Building out the first person shooter "Many Worlds" showcase
     - Character controller design
