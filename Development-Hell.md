@@ -38,6 +38,8 @@ The development of the Panda3D Tech Demo (2021) has not been without challenges 
     - Design and animation of a fully rendered starship cockpit exterior and interior
     - The character is 15 feet tall, that's okay right?
     - Procedural normal-mapping of a spacesuit and armature design
+    - Oh, so the Panda3D forum thread limit is 499 posts before being auto-locked? 
+    - ...that's interesting, Collaborative Sci-Fantasy Tech Demo Part 2 engaged
 
 - Building out the space simulator
     - Conventional or Newtonian movement?
