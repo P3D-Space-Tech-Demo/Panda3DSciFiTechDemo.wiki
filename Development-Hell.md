@@ -8,7 +8,7 @@ The development of the Panda3D Tech Demo (2021) has not been without challenges 
     - Sample Program arguments
     - "Why not a tech demo?"
 
-- Initial collaboration in the Collaborative Sci-Fantasy Tech Demo thread:
+- Initial collaboration in the Collaborative Sci-Fantasy Tech Demo thread
     - Recruitment did not go entirely as expected.
     - There were only three experienced Panda3D programmers available to work on the demo, in the world apparently.
     - We experienced design fragmentation at the earliest stages, debating whether or not to integrate the features of greatly differing internal Panda3D systems. 
