@@ -1,23 +1,7 @@
 The development of the Panda3D Tech Demo (2021) has not been without challenges which our team has overcome through study, hypothesis, collaboration, and testing. Designing a video game is hard work which comes with a tall software and design stack.
 
-1. **Initial Planning Stage: The Panda3D Forum**
-- Why are we building a tech demo for a 20 year old game engine?
-    - Panda3D is an advanced game engine which takes years to master. Our community lacked a whole engine Showcase which demonstrated modern Panda3D programming and exposed most or all of the features that a serious developer would be looking for to rapidly develop something complex from scratch.
+The following is a summary of some of the more trying design challenges we faced along the way, in roughly temporal order.
 
-- Initial inspiration from Epihaius
-    - Sample Program arguments
-    - "Why not a tech demo?"
-
-- Initial collaboration in the Collaborative Sci-Fantasy Tech Demo thread
-    - Recruitment did not go entirely as expected.
-    - There were only three experienced Panda3D programmers available to work on the demo, in the world apparently.
-    - We experienced design fragmentation at the earliest stages, debating whether or not to integrate the features of greatly differing internal Panda3D systems. 
-    - Perhaps we shouldn't design an entire planet, that might be hard.
-    - Implementing a procedural generation system for arbitrary spacecraft models is a bit tricky, and on occasion, a bit _twitchy_.
-    - A GitHub organization was created to support long-term tech demo development with the initial three developers.
-    - We took our collaboration to a private thread in order to make wild guesses and mistakes, and build the tricks that eventually become production quality code.
-
-2. **Development Hell**
 - How is a "proper" Panda3D instantiation conducted?
 - Design of the asset hierarchy, common.py , and module minimalism
 - Support for the instantiation of OOP and Structured design styles
