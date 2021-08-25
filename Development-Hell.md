@@ -3,11 +3,11 @@ The development of the Panda3D Tech Demo (2021) has not been without challenges 
 The following is a summary of some of the more trying design challenges we faced along the way, in roughly temporal order.
 
 **Initial Collaboration**
-    - We were aware that several developers had previously attempted to build programs which were demonstrative of Panda3D capabilities, yet they had all failed to complete their projects.
-    - Hence, trepidation was high at the earliest stages.
-    - In addition, Panda3D has been subject to a roughly 3-year long extension period to support Physically Based Rendering, which has created multiple ways to build Panda3D programs.
-    - glTF 2.0 and PBR support are still under continuing core development, which necessitated improvisational abilities in some of the more advanced rendering cases.
-    - We were aware that a team of just three developers was likely the bare minimum requirement to build a compelling tech demo with mechanics that span three or more game genres.
+- We were aware that several developers had previously attempted to build programs which were demonstrative of Panda3D capabilities, yet they had all failed to complete their projects.
+- Hence, trepidation was high at the earliest stages.
+- In addition, Panda3D has been subject to a roughly 3-year long extension period to support Physically Based Rendering, which has created multiple ways to build Panda3D programs.
+- glTF 2.0 and PBR support are still under continuing core development, which necessitated improvisational abilities in some of the more advanced rendering cases.
+- We were aware that a team of just three developers was likely the bare minimum requirement to build a compelling tech demo with mechanics that span three or more game genres.
 
 **Down in the Weeds**
 
